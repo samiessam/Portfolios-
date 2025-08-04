@@ -1,0 +1,393 @@
+/* row 436 */
+/* Start main rulez */
+
+.contianer {
+  width: 1170px;
+  margin: auto;
+}
+.clearfix {
+  clear: both;
+}
+.fl-lef {
+  float: left;
+}
+p {
+  line-height: 1.6;
+  color: #888;
+}
+h2,
+h3 {
+  text-transform: uppercase;
+  color: #555;
+}
+/* End main rulez */
+/* start Header */
+
+.header .slider {
+  background-color: #eee;
+  height: 600px;
+  background-image: url("../imges/portrait-elegant-professional-businessman-with-suitcase.jpg");
+  background-size: cover;
+}
+.header .slider .into {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  padding-top: 250px;
+  color: #fff;
+  width: 700px;
+}
+.header .slider .into h2 {
+  font-size: 50px;
+  border-bottom: 2px solid white;
+  border-top: 2px solid white;
+  font-weight: bold;
+  color: white;
+}
+
+.header .slider .into button {
+  background: none;
+  border: 2px solid #fff;
+  color: #fff;
+  padding: 10px 20px;
+  font-weight: bold;
+}
+.header .slider .into button:hover {
+  border: 2px solid #2ecc71;
+  color: #2ecc71;
+  cursor: pointer;
+}
+.header .navbar {
+  background-color: #252f31;
+  color: #fff;
+  overflow: hidden;
+}
+.header .navbar h2 {
+  color: white;
+}
+.header .navbar h2 span {
+  color: #2ecc71;
+}
+
+.header .navbar .contianer ul {
+  list-style: none;
+  padding-left: 0;
+  overflow: hidden;
+  float: right;
+}
+.header .navbar .contianer ul li {
+  padding: 10px;
+}
+.header .navbar .contianer ul li a {
+  text-decoration: none;
+  color: #fff;
+}
+.header .navbar .contianer ul li a.active,
+.header .navbar .contianer ul li a:hover {
+  color: #2ecc71;
+}
+/* End Header */
+/* start features */
+.features {
+  overflow: hidden;
+  padding-top: 40px;
+  padding-bottom: 50px;
+}
+.features .feat {
+  width: calc(100% / 3);
+}
+
+/* end features */
+/* start About */
+.about-me {
+  background-color: #f2f2f2;
+  overflow: hidden;
+}
+.about-me .imge {
+  width: 40%;
+}
+.about-me .imge img {
+  width: 100%;
+  height: 650px;
+}
+
+.about-me .about {
+  width: 60%;
+  overflow: hidden;
+}
+.about-me .about h2 {
+  margin: 40px 0 20px 40px;
+}
+
+.about-me .about > p {
+  margin: 0 0 10px 40px;
+}
+.about-me .about > p:last-of-type {
+  margin-top: 30px;
+}
+.about-me .about div {
+  margin: 10px 0 0 40px;
+}
+.about-me .about .parsonal div {
+  width: calc(50% - 50px);
+  margin-top: 40px;
+}
+
+.about-me .about .parsonal div i {
+  width: 40px;
+  margin: 30px 20px 0 -25px;
+  color: #2ecc71;
+}
+.about-me .about .parsonal div p {
+  margin-left: 35px;
+}
+
+/* End About */
+/* start skills */
+
+.skills .my-skills > p {
+  margin: 0 0 10px 40px;
+}
+.skills .my-skills > p:last-of-type {
+  margin-top: 30px;
+}
+.skills {
+  padding-top: 30px;
+  padding-bottom: 30px;
+  overflow: hidden;
+}
+.skills h2 {
+  margin: 5px 0 20px 40px;
+}
+
+.skills .contianer > div {
+  width: 50%;
+}
+
+.skills button {
+  background: none;
+  border: 2px solid #2ecc71;
+  color: #2ecc71;
+  padding: 10px 40px;
+  margin-left: 40px;
+  margin-top: 30px;
+}
+
+.skills .progress .thicnical div {
+  background-color: #eee;
+  width: 400px;
+  height: 20px;
+  margin: auto;
+}
+.skills .progress .thicnical div span {
+  background-color: #2ecc71;
+  height: 100%;
+  display: block;
+  text-align: right;
+  color: #eee;
+}
+.skills .progress .thicnical h3 {
+  margin: 20px 0 0 100px;
+}
+/* end skills */
+/* start resume me */
+.resume h2 {
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+.resume {
+  background-color: #eee;
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+.resume .contianer {
+  text-align: center;
+}
+.resume button {
+  background: none;
+  border: 2px solid #2ecc71;
+  color: #2ecc71;
+  padding: 10px 40px;
+  margin-left: 40px;
+  margin-top: 40px;
+}
+/* end resume me */
+/* start Testimonials me */
+.Testimonials > div:first-of-type {
+  width: 50%;
+}
+.Testimonials > div:last-of-type {
+  width: 45%;
+  margin-left: 5%;
+}
+.Testimonials {
+  overflow: hidden;
+}
+
+.Testimonials .graphic-des h3 {
+  padding-top: 40px;
+}
+.all span {
+  background-color: #2ecc71;
+  color: white;
+  font-weight: bold;
+  padding: 5px 5px;
+  text-align: center;
+  align-items: center;
+  display: inline-block;
+}
+
+/* end Testimonials me */
+
+/* start work Experience/ */
+.all .workexps > div:first-of-type {
+  width: 50%;
+}
+.all .workexps > div:last-of-type {
+  width: 45%;
+  margin-left: 5%;
+}
+
+.all .workexps {
+  overflow: hidden;
+}
+.all .workexps .leadweb h3 {
+  padding-top: 40px;
+}
+
+/* end work Experience/ */
+
+/* startjohn-stone */
+.john-stone {
+  background-color: #eee;
+  padding-bottom: 30px;
+  padding-top: 30px;
+}
+.john-stone .contianer {
+  text-align: center;
+}
+.john-stone h3 {
+  cursor: pointer;
+}
+.john-stone h3:hover {
+  color: #2ecc71;
+}
+.john-stone .loaoding div {
+  width: 10px;
+  height: 10px;
+  border: 2px solid #2ecc71;
+  display: inline-block;
+  background-color: none;
+}
+.john-stone .loaoding {
+  padding: 10px 0 30px 0;
+}
+.john-stone div q {
+  padding-top: 50px;
+}
+/* end john-stone */
+/* start Portfolio  */
+.portfolio {
+  text-align: center;
+  padding-top: 50px;
+  padding-bottom: 70px;
+}
+
+.portfolio p {
+  margin-bottom: 30px;
+}
+.portfolio .our-work {
+  overflow: hidden;
+}
+.portfolio .our-work div {
+  width: calc(100% / 3);
+  height: calc(100% / 3);
+  margin-bottom: 20px;
+}
+.portfolio .our-work div img {
+  width: 92%;
+  margin: 10px;
+  padding: 3px;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  box-shadow: 10px 10px 12px #ccc;
+  height: 360px;
+}
+
+/* end Portfolio  */
+/* start contact-me  */
+
+.contact-me {
+  background-color: #252f31;
+  overflow: hidden;
+}
+.contact-me h2 {
+  color: #fff;
+  text-transform: uppercase;
+}
+
+.contact-me .info {
+  width: 50%;
+  margin: 40px 0;
+}
+.contact-me .info p strong {
+  color: #fff;
+  font-weight: bold;
+  margin-right: 50px;
+}
+.contact-me .form {
+  width: 45%;
+  margin-left: 5%;
+
+  margin-top: 70px;
+}
+
+.contact-me .form input[type="text"] {
+  width: 80%;
+  background-color: #555;
+  border: none;
+  margin: 10px 0 20px 0;
+  display: block;
+  padding: 15px;
+}
+.contact-me .form label {
+  margin-top: 10px;
+  display: block;
+  color: #fff;
+}
+.contact-me .form textarea {
+  width: 80%;
+  height: 300px;
+  background-color: #555;
+  border: none;
+  display: block;
+  margin: 10px 0 30px 0;
+}
+.contact-me .form input[type="submit"] {
+  background-color: #191e22;
+  border: black;
+  color: #fff;
+  padding: 20px 50px;
+  margin-bottom: 10px;
+  margin-bottom: 40px;
+}
+/* end contact-me   */
+.footer {
+  text-align: center;
+  background-color: #191e22;
+  color: #6a6e7a;
+  padding: 20px 0;
+}
+.footer ul {
+  margin: 0;
+  padding: 0;
+}
+.footer ul li {
+  list-style: none;
+  display: inline-block;
+}
+.footer ul li i {
+  width: 20px;
+  height: 20px;
+  margin: 10px 5px 40px 0;
+}
